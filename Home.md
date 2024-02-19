@@ -1,1 +1,1 @@
-Welcome to the Data-cleaning-Projects wiki!
+![Hotel](https://storage.googleapis.com/kaggle-datasets-images/1437463/2378746/e31e8170a1e0c43cadb0eeb3f6af8159/dataset-cover.jpg?t=2021-06-29-05-38-03)Welcome to the Data-cleaning-Projects wiki!
